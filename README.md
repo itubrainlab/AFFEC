@@ -5,8 +5,9 @@ Developer toolkit for the **AFFEC (Advancing Face-to-Face Emotion Communication)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14794876.svg)](https://doi.org/10.5281/zenodo.14794876)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-You can check the paper describing the dataset [here](https://ieeexplore.ieee.org/abstract/document/11595756?casa_token=DRhb04UUoOoAAAAA:t5-ghgTursZf8l7aUfLpf86fYyRj5gephN32FQShL4fNkLrtL4_jIPmZU1n6sY_18otrNytTJEGWiCc) and [here](https://arxiv.org/abs/2504.18969), and you can cite it as:
+You can check the paper describing the dataset [here](https://ieeexplore.ieee.org/abstract/document/11595756?casa_token=DRhb04UUoOoAAAAA:t5-ghgTursZf8l7aUfLpf86fYyRj5gephN32FQShL4fNkLrtL4_jIPmZU1n6sY_18otrNytTJEGWiCc) and [here](https://arxiv.org/abs/2504.18969).
 
+You can cite it as
 ```
 Seikavandi, Meisam Jamshidi, Laurits Dixen, Jostein Fimland, 
 Sree Keerthi Desu, Antonia-Bianca Zserai, Ye Sul Lee, 
@@ -14,7 +15,16 @@ Maria Barrett, and Paolo Burelli.
 "Advancing face-to-face emotion communication: A multimodal dataset (affec)." 
 IEEE Transactions on Affective Computing (2026).
 ```
-
+or using this bibtex code:
+```
+@article{seikavandi2026advancing,
+  title={Advancing face-to-face emotion communication: A multimodal dataset (affec)},
+  author={Seikavandi, Meisam Jamshidi and Dixen, Laurits and Fimland, Jostein and Desu, Sree Keerthi and Zserai, Antonia-Bianca and Lee, Ye Sul and Barrett, Maria and Burelli, Paolo},
+  journal={IEEE Transactions on Affective Computing},
+  year={2026},
+  publisher={IEEE}
+}
+```
 
 AFFEC is a multimodal affective computing dataset capturing **72 participants** across **84 simulated emotional dialogues** (~5 000 trials, 20 000+ emotion labels). Modalities: **EEG, Eye Tracking, Pupil, GSR, Facial Action Units, Cursor Tracking**, with **felt and perceived** arousal/valence labels.
 
